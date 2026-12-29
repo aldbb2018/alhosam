@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta http-equiv="pragma" content="no-cache">
+  <meta http-equiv="expires" content="-1">
+  <title>شبكة الحسام نت | تسجيل الدخول</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <span class="bg-hex h1" aria-hidden="true"></span>
+  <span class="bg-hex h2" aria-hidden="true"></span>
+  <span class="bg-hex h3" aria-hidden="true"></span>
+
+  <main class="cyber-frame">
+    <!-- 1. Hero Brand Emblem -->
+    <header class="hero-header">
+      <svg class="hero-emblem" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="الحسام نت">
+        <defs>
+          <linearGradient id="limeGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#b4ff50"/>
+            <stop offset="55%" stop-color="#6ee414"/>
+            <stop offset="100%" stop-color="#3a9604"/>
+          </linearGradient>
+          <linearGradient id="metalText" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="48%" stop-color="#e3eae2"/>
+            <stop offset="100%" stop-color="#9aa89b"/>
+          </linearGradient>
+          <linearGradient id="shieldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#e9f5e6"/>
+            <stop offset="35%" stop-color="#76e818"/>
+            <stop offset="70%" stop-color="#4e5d4f"/>
+            <stop offset="100%" stop-color="#d5e5d2"/>
+          </linearGradient>
+          <linearGradient id="shieldBg" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#112314"/>
+            <stop offset="100%" stop-color="#050b06"/>
+          </linearGradient>
+          <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="3.2" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- Glowing Wi-Fi waves above shield -->
+        <g fill="none" stroke="url(#limeGlow)" stroke-linecap="round" filter="url(#neon)">
+          <path d="M142 36 Q180 6 218 36" stroke-width="4.5"/>
+          <path d="M153 45 Q180 22 207 45" stroke-width="4"/>
+          <path d="M164 53 Q180 39 196 53" stroke-width="3.5"/>
+        </g>
+
+        <!-- Shield -->
+        <g transform="translate(180, 95)">
+          <path d="M0 -48 L42 -36 L38 8 C35 30 18 46 0 54 C-18 46 -35 30 -38 8 L-42 -36 Z"
+                fill="url(#shieldBg)" stroke="url(#shieldRim)" stroke-width="3.5"/>
+          <path d="M0 -40 L33 -30 L30 6 C27 24 14 37 0 44 C-14 37 -27 24 -30 6 L-33 -30 Z"
+                fill="none" stroke="#76e818" stroke-width="1.2" opacity="0.6"/>
+          <!-- Subtle circuit traces inside shield -->
+          <g stroke="#76e818" stroke-width="1.1" opacity="0.38" fill="none">
+            <path d="M-24 -14 L-12 -14 L-8 -8"/>
+            <path d="M24 -14 L14 -14 L10 -8"/>
+            <path d="M-22 10 L-10 10 L-4 18"/>
+            <path d="M22 10 L10 10 L6 18"/>
+            <circle cx="-24" cy="-14" r="2" fill="#76e818"/>
+            <circle cx="24" cy="-14" r="2" fill="#76e818"/>
+            <circle cx="-22" cy="10" r="2" fill="#76e818"/>
+            <circle cx="22" cy="10" r="2" fill="#76e818"/>
+          </g>
+          <!-- Stylized sword crossing top-right -->
+          <g transform="rotate(36) translate(6,-18)">
+            <rect x="-2.4" y="-34" width="4.8" height="36" rx="1.5" fill="url(#metalText)"/>
+            <rect x="-9" y="-2" width="18" height="4" rx="2" fill="#dce6da"/>
+            <rect x="-2.6" y="2" width="5.2" height="12" rx="1.5" fill="#76e818"/>
+            <circle cx="0" cy="-35" r="3" fill="#e9f5e6"/>
+          </g>
+          <!-- Metallic Arabic letter ح -->
+          <text x="0" y="22" text-anchor="middle" font-family="Tajawal, sans-serif" font-size="78" font-weight="900"
+                fill="url(#metalText)" stroke="#0c1a0e" stroke-width="2" paint-order="stroke">ح</text>
+        </g>
+
+        <!-- Glowing curved separator under الحسام -->
+        <path d="M62 170 Q180 144 298 170 Q180 156 62 170 Z" fill="url(#limeGlow)" filter="url(#neon)" opacity="0.92"/>
+
+        <!-- Main Wordmark الحسام -->
+        <text x="180" y="160" text-anchor="middle" font-family="Tajawal, sans-serif" font-size="68" font-weight="900"
+              fill="url(#metalText)" stroke="#09120a" stroke-width="4" paint-order="stroke">الحسام</text>
+
+        <!-- Lower net ribbon نت -->
+        <g>
+          <path d="M128 176 L232 176 L216 208 L144 208 Z" fill="#060d07" stroke="#76e818" stroke-width="2" opacity="0.92"/>
+          <path d="M108 174 L126 198 M252 174 L234 198" stroke="#76e818" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+          <text x="180" y="200" text-anchor="middle" font-family="Tajawal, sans-serif" font-size="30" font-weight="900"
+                fill="url(#limeGlow)" filter="url(#neon)">نت</text>
+        </g>
+      </svg>
+
+      <div class="brand-sub-en">ALHUSSAM NET</div>
+      <div class="brand-tagline">إنترنت أسرع .. اتصال أقوى</div>
+    </header>
+
+    <!-- 2. Login Card -->
+    <section class="cyber-card" aria-label="تسجيل الدخول">
+      <div class="card-head">
+        <div class="card-head-main">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4V9Z"/>
+              <path d="M12 7v2M12 11v2M12 15v2"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="card-title">تسجيل الدخول</h1>
+            <p class="card-subtitle">أدخل رقم الكرت للاتصال بالإنترنت</p>
+          </div>
+        </div>
+        <span class="status-pill">
+          <span>متصل الآن</span>
+          <span class="status-dot" aria-hidden="true"></span>
+        </span>
+      </div>
+
+      <!-- Error Banner (shown only on MikroTik error) -->
+      <div id="errorBanner" class="error-banner is-hidden" role="alert" data-error="$(error)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M12 8v4M12 16h.01"/>
+        </svg>
+        <span id="errorText">$(error)</span>
+      </div>
+
+      <form id="loginForm" class="login-form" name="login" action="$(link-login-only)" method="post" autocomplete="off">
+        <input type="hidden" name="dst" value="$(link-orig)">
+        <input type="hidden" name="popup" value="true">
+
+        <div class="input-pill">
+          <span class="input-card-badge" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="2" y="5" width="20" height="14" rx="2.5"/>
+              <rect x="2" y="8.5" width="20" height="2.4" fill="#fff"/>
+              <rect x="5" y="13.5" width="5" height="2" rx="1" fill="#fff"/>
+              <circle cx="17.5" cy="14.5" r="1.4" fill="#fff"/>
+            </svg>
+          </span>
+          <input id="usernameInput" class="card-input" name="username" type="text"
+                 inputmode="text" placeholder="أدخُل رقم الكرت هنا" required autofocus>
+          <button type="button" id="scanCardBtn" class="input-scan-btn" title="مسح رمز QR" aria-label="مسح رمز QR">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <path d="M4 8V6a2 2 0 0 1 2-2h2"/>
+              <path d="M16 4h2a2 2 0 0 1 2 2v2"/>
+              <path d="M20 16v2a2 2 0 0 1-2 2h-2"/>
+              <path d="M8 20H6a2 2 0 0 1-2-2v-2"/>
+              <path d="M7 12h10"/>
+            </svg>
+            <span class="scan-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </button>
+        </div>
+
+        <div id="passwordWrap" class="input-pill is-hidden">
+          <span class="input-card-badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="4" y="11" width="16" height="10" rx="2"/>
+              <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+            </svg>
+          </span>
+          <input id="passwordInput" class="card-input" name="password" type="password" placeholder="كلمة السر (اختياري)">
+        </div>
+
+        <button type="submit" class="btn-neon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <path d="M2 8.5a15.5 15.5 0 0 1 20 0"/>
+            <path d="M5.5 12.2a10.5 10.5 0 0 1 13 0"/>
+            <path d="M9.2 15.8a5.5 5.5 0 0 1 5.6 0"/>
+            <circle cx="12" cy="19" r="1.2" fill="currentColor"/>
+          </svg>
+          <span>تسجيل الدخول</span>
+          <span class="btn-arrow" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m15 18-6-6 6-6"/>
+            </svg>
+          </span>
+        </button>
+      </form>
+
+      <div class="card-security-note">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+          <path d="M12 8v4l2 1"/>
+        </svg>
+        <span>اتصال آمن وسريع لجميع الأجهزة</span>
+      </div>
+    </section>
+
+    <!-- 3. Packages / Pricing Table -->
+    <section aria-label="فئات الكروت">
+      <div class="section-head">
+        <div class="icon-box" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+            <path d="m12 3 9 5-9 5-9-5 9-5Z"/>
+            <path d="m3 12 9 5 9-5"/>
+            <path d="m3 16 9 5 9-5"/>
+          </svg>
+        </div>
+        <div>
+          <h2 class="section-title">فئات الكروت</h2>
+          <p class="section-subtitle">اختر الفئة المناسبة لك</p>
+        </div>
+      </div>
+
+      <div class="packages-shell">
+        <table class="packages-table">
+          <thead>
+            <tr>
+              <th>
+                <span class="th-inner">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82Z"/>
+                    <circle cx="7" cy="7" r="1.2" fill="currentColor"/>
+                  </svg>
+                  <span>السعر</span>
+                </span>
+              </th>
+              <th>
+                <span class="th-inner">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                    <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+                    <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/>
+                  </svg>
+                  <span>الحجم</span>
+                </span>
+              </th>
+              <th>
+                <span class="th-inner">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                  </svg>
+                  <span>الوقت</span>
+                </span>
+              </th>
+              <th>
+                <span class="th-inner">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <rect x="3" y="5" width="18" height="16" rx="2"/>
+                    <path d="M16 3v4M8 3v4M3 10h18"/>
+                  </svg>
+                  <span>الأيام</span>
+                </span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-plan="100 ريال">
+              <td>
+                <span class="price-cell">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 10h6M9 14h6"/>
+                  </svg>
+                  <span>100 ريال</span>
+                </span>
+              </td>
+              <td>150 ميجا</td>
+              <td>
+                <span class="time-cell">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>3 ساعات</span>
+                </span>
+              </td>
+              <td class="days-cell">1 يوم</td>
+            </tr>
+            <tr data-plan="250 ريال">
+              <td>
+                <span class="price-cell">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4V9Z"/>
+                  </svg>
+                  <span>250 ريال</span>
+                </span>
+              </td>
+              <td>500 ميجا</td>
+              <td>
+                <span class="time-cell">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>5 ساعات</span>
+                </span>
+              </td>
+              <td class="days-cell">1 يوم</td>
+            </tr>
+            <tr data-plan="500 ريال">
+              <td>
+                <span class="price-cell">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4V9Z"/>
+                  </svg>
+                  <span>500 ريال</span>
+                </span>
+              </td>
+              <td>1200 ميجا</td>
+              <td>
+                <span class="time-cell">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>10 ساعات</span>
+                </span>
+              </td>
+              <td class="days-cell">1 يوم</td>
+            </tr>
+            <tr class="is-popular" data-plan="1000 ريال (الأكثر طلباً)">
+              <td>
+                <span class="price-cell">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4V9Z"/>
+                  </svg>
+                  <span>1000 ريال</span>
+                </span>
+              </td>
+              <td>3 جيجا</td>
+              <td>48 ساعة</td>
+              <td class="days-cell">
+                <span class="popular-wrap">
+                  <span>2 يوم</span>
+                  <span class="popular-badge">الأكثر طلباً</span>
+                </span>
+              </td>
+            </tr>
+            <tr data-plan="1500 ريال">
+              <td>
+                <span class="price-cell">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4V9Z"/>
+                  </svg>
+                  <span>1500 ريال</span>
+                </span>
+              </td>
+              <td>5 جيجا</td>
+              <td>
+                <span class="time-cell">
+                  <span class="infinity-icon">∞</span>
+                  <span>الوقت مفتوح</span>
+                </span>
+              </td>
+              <td class="days-cell">30 يوم</td>
+            </tr>
+            <tr data-plan="2500 ريال">
+              <td>
+                <span class="price-cell">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4V9Z"/>
+                  </svg>
+                  <span>2500 ريال</span>
+                </span>
+              </td>
+              <td>10 جيجا</td>
+              <td>
+                <span class="time-cell">
+                  <span class="infinity-icon">∞</span>
+                  <span>مفتوح</span>
+                </span>
+              </td>
+              <td class="days-cell">30 يوم</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. Bottom Info Cards -->
+    <section class="info-grid" aria-label="معلومات وخدمة العملاء">
+      <button type="button" class="info-card" data-open-modal="salesPointsModal">
+        <div class="info-circle" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <h3>أماكن تواجد الكروت</h3>
+        <p>الكروت متوفرة لدى جميع نقاط البيع المعتمدة</p>
+        <div class="info-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      </button>
+
+      <a class="info-card" href="https://wa.me/967712066003" target="_blank" rel="noopener">
+        <div class="info-circle" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+            <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/>
+            <path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3Z"/>
+          </svg>
+        </div>
+        <h3>خدمة العملاء</h3>
+        <div class="phone-row">
+          <span class="wa-badge" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/>
+            </svg>
+          </span>
+          <span class="phone-number">712066003</span>
+        </div>
+        <p>للاستفسار والدعم الفني</p>
+      </a>
+    </section>
+
+    <!-- 5. Footer -->
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+          <path d="M2 8.5a15.5 15.5 0 0 1 20 0"/>
+          <path d="M6 12.5a10 10 0 0 1 12 0"/>
+          <path d="M10 16.5a4.5 4.5 0 0 1 4 0"/>
+          <circle cx="12" cy="19.5" r="1" fill="currentColor"/>
+        </svg>
+        <span>شبكة الحسام نت © 2025</span>
+      </div>
+      <div class="footer-rights">جميع الحقوق محفوظة</div>
+      <div class="dev-credit">
+        <span>تصميم وتطوير:</span>
+        <a href="https://wa.me/967771765423" target="_blank" rel="noopener">م/ رياض الحيدري</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Sales Points Modal -->
+  <div id="salesPointsModal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="salesModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="salesModalTitle">أماكن تواجد الكروت</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="إغلاق">×</button>
+      </div>
+      <ul class="modal-list">
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>جميع البقالات والسوبرماركت المجاورة للشبكة</span>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>نقاط البيع المعتمدة والمراكز القريبة</span>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          <span>للطلب أو الاستفسار: <strong dir="ltr">712066003</strong></span>
+        </li>
+      </ul>
+      <button type="button" class="btn-outline" data-close-modal>إغلاق</button>
+    </div>
+  </div>
+
+  <!-- QR Info Modal -->
+  <div id="qrModal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="qrModalTitle">مسح كرت Wi-Fi</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="إغلاق">×</button>
+      </div>
+      <p style="font-size:13.5px;color:#b8cab9;margin-bottom:14px;line-height:1.6;">
+        يمكنك إدخال رقم الكرت مباشرة في الخانة البيضاء، أو لصقه من الرسالة. الأرقام العربية تتحول تلقائياً إلى أرقام إنجليزية.
+      </p>
+      <button type="button" class="btn-outline" data-close-modal>حسناً</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

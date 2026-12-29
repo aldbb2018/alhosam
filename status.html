@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta http-equiv="pragma" content="no-cache">
+  <meta http-equiv="expires" content="-1">
+  <meta http-equiv="refresh" content="60">
+  <title>شبكة الحسام نت | حالة الاتصال</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <span class="bg-hex h1" aria-hidden="true"></span>
+  <span class="bg-hex h2" aria-hidden="true"></span>
+
+  <main class="cyber-frame">
+    <header class="hero-header">
+      <div class="brand-sub-en">ALHUSSAM NET</div>
+      <div class="brand-tagline">إنترنت أسرع .. اتصال أقوى</div>
+    </header>
+
+    <section class="cyber-card">
+      <div class="card-head">
+        <div class="card-head-main">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
+              <path d="M2 8.5a15.5 15.5 0 0 1 20 0"/>
+              <path d="M5.5 12.2a10.5 10.5 0 0 1 13 0"/>
+              <path d="M9.2 15.8a5.5 5.5 0 0 1 5.6 0"/>
+              <circle cx="12" cy="19" r="1.2" fill="currentColor"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="card-title">حالة الاشتراك</h1>
+            <p class="card-subtitle">معلومات جلستك الحالية</p>
+          </div>
+        </div>
+        <span class="status-pill">
+          <span>متصل الآن</span>
+          <span class="status-dot" aria-hidden="true"></span>
+        </span>
+      </div>
+
+      <div class="status-hero">
+        <div class="quota-ring-wrap">
+          <svg viewBox="0 0 148 148">
+            <defs>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#43a306"/>
+                <stop offset="100%" stop-color="#9dff2b"/>
+              </linearGradient>
+            </defs>
+            <circle cx="74" cy="74" r="62" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="11"/>
+            <circle id="quotaRing" cx="74" cy="74" r="62" fill="none" stroke="url(#ringGrad)"
+                    stroke-width="11" stroke-linecap="round"
+                    data-bytes-in="$(bytes-in)"
+                    data-bytes-out="$(bytes-out)"
+                    data-remain="$(remain-bytes-total)"
+                    style="transition: stroke-dashoffset .6s ease;"/>
+          </svg>
+          <div class="quota-ring-center">
+            <span id="quotaPercent" class="quota-percent">100%</span>
+            <span id="quotaLabel" class="quota-label">الرصيد مفتوح</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-tile is-accent">
+          <div class="stat-k">رقم الكرت</div>
+          <div class="stat-v" data-mk-fallback="123456">$(username)</div>
+        </div>
+        <div class="stat-tile is-accent">
+          <div class="stat-k">الوقت المتبقي</div>
+          <div class="stat-v" data-mk-fallback="مفتوح">$(session-time-left)</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-k">التحميل (Download)</div>
+          <div class="stat-v" data-mk-fallback="0 MB">$(bytes-out-nice)</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-k">الرفع (Upload)</div>
+          <div class="stat-v" data-mk-fallback="0 MB">$(bytes-in-nice)</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-k">مدة الاتصال</div>
+          <div class="stat-v" data-mk-fallback="00:00:00">$(uptime)</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-k">عنوان IP</div>
+          <div class="stat-v" data-mk-fallback="10.0.0.25">$(ip)</div>
+        </div>
+      </div>
+
+      <div class="btn-stack">
+        <button type="button" class="btn-outline" onclick="location.reload()">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+            <path d="M21 3v6h-6"/>
+          </svg>
+          <span>تحديث البيانات</span>
+        </button>
+
+        <form action="$(link-logout)" name="logout" method="post">
+          <input type="hidden" name="erase-cookie" value="on">
+          <button type="submit" class="btn-danger">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+              <path d="m16 17 5-5-5-5"/>
+              <path d="M21 12H9"/>
+            </svg>
+            <span>تسجيل الخروج</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section class="info-grid" aria-label="الدعم الفني">
+      <a class="info-card" href="login.html">
+        <div class="info-circle" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1a2 2 0 0 0 0 4v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2 2 0 0 0 0-4V9Z"/>
+          </svg>
+        </div>
+        <h3>فئات الكروت</h3>
+        <p>عرض الباقات المتاحة</p>
+      </a>
+
+      <a class="info-card" href="https://wa.me/967712066003" target="_blank" rel="noopener">
+        <div class="info-circle" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+            <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/>
+            <path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3Z"/>
+          </svg>
+        </div>
+        <h3>خدمة العملاء</h3>
+        <div class="phone-row"><span class="phone-number">712066003</span></div>
+      </a>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-brand">شبكة الحسام نت © 2025</div>
+      <div class="footer-rights">جميع الحقوق محفوظة</div>
+      <div class="dev-credit">
+        <span>تصميم وتطوير:</span>
+        <a href="https://wa.me/967771765423" target="_blank" rel="noopener">م/ رياض الحيدري</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
